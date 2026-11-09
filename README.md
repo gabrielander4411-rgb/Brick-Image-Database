@@ -3,7 +3,9 @@ A mostly complete image database of all LEGO® parts. Not suited for AI training
 # LEGO® Part Image Database (LDraw™ Based)
 
 This repository contains a collection of PNG renders for LEGO parts, generated from the LDraw parts library.
+
 Because there doesn't seem to be a big, easily available, database of LEGO part images, I took it upon myself to make one.
+
 This database contains a single picture per LEGO part and therefore isn't suited for AI training. It is more for people trying to digitalize their collection or other hobby projects.
 
 ## Legal & Licensing
